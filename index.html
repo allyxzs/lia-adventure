@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b2350">
+<meta name="description" content="Lia Adventure — jogo pixel original: colete 12 cristais ao entardecer e desvie das gosmas.">
+<title>Lia Adventure — caça aos cristais</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>✦ Lia Adventure</h1>
+    <p class="tagline">Colete os 12 cristais ao entardecer e desvie das gosmas.</p>
+  </header>
+
+  <section class="hud" aria-label="Placar">
+    <div>Pontos <strong id="score">0</strong></div>
+    <div>Cristais <strong id="crystals">0/12</strong></div>
+    <div>Vidas <strong id="lives" class="lives">♥♥♥</strong></div>
+    <div>Recorde <strong id="best">0</strong></div>
+  </section>
+
+  <canvas id="game" width="480" height="320" aria-label="Área do jogo Lia Adventure"></canvas>
+  <p id="message" class="message" role="status"></p>
+
+  <section class="controls" aria-label="Controles na tela">
+    <button type="button" data-input="left" aria-label="Andar para a esquerda">◀</button>
+    <button type="button" data-input="jump" aria-label="Pular">⤒ Pular</button>
+    <button type="button" data-input="right" aria-label="Andar para a direita">▶</button>
+    <button type="button" id="restart">↻ Reiniciar</button>
+  </section>
+
+  <footer>
+    <p>Teclado: setas ou A/D para andar, espaço/W/↑ para pular, P pausa, R reinicia.
+    Jogo e sprites originais, feitos para este repositório. Sem conta, sem telemetria:
+    o recorde fica só no seu navegador.</p>
+  </footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
